@@ -83,14 +83,14 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.6.5",
-          "buildVersion": "5006",
-          "date": "2026-11-07T23:44:29Z",
-          "localizedDescription": "Updates Tsumiru to version 1.6.5.",
-          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.5/tsumiru-v1.6.5-ios.ipa",
-          "size": 17346615,
+          "version": "1.6.6",
+          "buildVersion": "5007",
+          "date": "2026-12-02T17:52:32Z",
+          "localizedDescription": "Updates Tsumiru to version 1.6.6.",
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.6/tsumiru-v1.6.6-ios.ipa",
+          "size": 17582268,
           "minOSVersion": "15.0",
-          "sha256": "695878a0aaafac50f253ac52aad117493b119071d7e2573fbaaef463a2f2ca85"
+          "sha256": "12a61a8d12554ad4f71df09daf3ca8e9ba2beefbfa978e06ac774ee16d01f67f"
         }
       ],
       "appPermissions": {
@@ -101,11 +101,11 @@
           "NSPhotoLibraryUsageDescription": "Save manga pages to your photo library."
         }
       },
-      "version": "1.6.5",
-      "versionDate": "2026-11-07T23:44:29Z",
-      "versionDescription": "Updates Tsumiru to version 1.6.5.",
-      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.5/tsumiru-v1.6.5-ios.ipa",
-      "size": 17346615
+      "version": "1.6.6",
+      "versionDate": "2026-12-02T17:52:32Z",
+      "versionDescription": "Updates Tsumiru to version 1.6.6.",
+      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.6/tsumiru-v1.6.6-ios.ipa",
+      "size": 17582268
     }
   ],
   "news": []
