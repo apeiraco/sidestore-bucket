@@ -17,14 +17,14 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.2.7",
-          "buildVersion": "1.2.7",
-          "date": "2026-08-14T07:45:22Z",
-          "localizedDescription": "Fixes issue #169, adds a WebDAV password visibility toggle, and adds a configurable download path.",
-          "downloadURL": "https://github.com/raoxwup/haka_comic/releases/download/1.2.7/no-codesign-ios-v1.2.7.ipa",
-          "size": 13182030,
-          "minOSVersion": "13.0",
-          "sha256": "76bb40765cda5693656dee6156414f3f7986b44420c9682f2aaff7a1ea312031"
+          "version": "1.2.8",
+          "buildVersion": "1.2.8",
+          "date": "2026-12-03T09:55:01Z",
+          "localizedDescription": "Updates HaKa Comic to version 1.2.8.",
+          "downloadURL": "https://github.com/raoxwup/haka_comic/releases/download/1.2.8/no-codesign-ios-v1.2.8.ipa",
+          "size": 12847818,
+          "minOSVersion": "15.0",
+          "sha256": "eb6ee00f0ca0cc728d18cf13d3deca82cf0037b7e4a025c9caf10a86ace55dfa"
         }
       ],
       "appPermissions": {
@@ -35,11 +35,11 @@
           "NSPhotoLibraryUsageDescription": "Allow Runner to access your photos."
         }
       },
-      "version": "1.2.7",
-      "versionDate": "2026-08-14T07:45:22Z",
-      "versionDescription": "Fixes issue #169, adds a WebDAV password visibility toggle, and adds a configurable download path.",
-      "downloadURL": "https://github.com/raoxwup/haka_comic/releases/download/1.2.7/no-codesign-ios-v1.2.7.ipa",
-      "size": 13182030
+      "version": "1.2.8",
+      "versionDate": "2026-12-03T09:55:01Z",
+      "versionDescription": "Updates HaKa Comic to version 1.2.8.",
+      "downloadURL": "https://github.com/raoxwup/haka_comic/releases/download/1.2.8/no-codesign-ios-v1.2.8.ipa",
+      "size": 12847818
     },
     {
       "name": "JHenTai",

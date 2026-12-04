@@ -8,7 +8,7 @@
 
 | 应用 | 版本（构建） | 最低 iOS 版本 | 下载大小 | 下载 |
 | --- | --- | --- | --- | --- |
-| [HaKa Comic](https://github.com/raoxwup/haka_comic) | 1.2.7 (1.2.7) | 13.0 | 12.6 MiB | [IPA](https://github.com/raoxwup/haka_comic/releases/download/1.2.7/no-codesign-ios-v1.2.7.ipa) |
+| [HaKa Comic](https://github.com/raoxwup/haka_comic) | 1.2.8 (1.2.8) | 15.0 | 12.3 MiB | [IPA](https://github.com/raoxwup/haka_comic/releases/download/1.2.8/no-codesign-ios-v1.2.8.ipa) |
 | [JHenTai](https://github.com/jiangtian616/JHenTai) | 8.0.18 (344) | 13.0 | 12.4 MiB | [IPA](https://github.com/jiangtian616/JHenTai/releases/download/v8.0.18/JHenTai_8.0.18%2B344.ipa) |
 | [Tsumiru](https://github.com/Suwayomi/Suwayomi-Tsumiru) | 1.6.6 (5007) | 15.0 | 16.8 MiB | [IPA](https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.6/tsumiru-v1.6.6-ios.ipa) |
 

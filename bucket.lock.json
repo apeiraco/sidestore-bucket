@@ -3,20 +3,20 @@
   "apps": {
     "haka-comic": {
       "repo": "raoxwup/haka_comic",
-      "tag": "1.2.7",
-      "releaseID": 370422899,
-      "assetID": 514107351,
-      "assetUpdatedAt": "2026-08-14T07:41:01Z",
+      "tag": "1.2.8",
+      "releaseID": 467534786,
+      "assetID": 826557780,
+      "assetUpdatedAt": "2026-12-03T09:51:44Z",
       "bundleIdentifier": "com.github.raoxwup.hakacomic",
       "version": {
-        "version": "1.2.7",
-        "buildVersion": "1.2.7",
-        "date": "2026-08-14T07:45:22Z",
-        "localizedDescription": "Fixes issue #169, adds a WebDAV password visibility toggle, and adds a configurable download path.",
-        "downloadURL": "https://github.com/raoxwup/haka_comic/releases/download/1.2.7/no-codesign-ios-v1.2.7.ipa",
-        "size": 13182030,
-        "minOSVersion": "13.0",
-        "sha256": "76bb40765cda5693656dee6156414f3f7986b44420c9682f2aaff7a1ea312031"
+        "version": "1.2.8",
+        "buildVersion": "1.2.8",
+        "date": "2026-12-03T09:55:01Z",
+        "localizedDescription": "Updates HaKa Comic to version 1.2.8.",
+        "downloadURL": "https://github.com/raoxwup/haka_comic/releases/download/1.2.8/no-codesign-ios-v1.2.8.ipa",
+        "size": 12847818,
+        "minOSVersion": "15.0",
+        "sha256": "eb6ee00f0ca0cc728d18cf13d3deca82cf0037b7e4a025c9caf10a86ace55dfa"
       },
       "appPermissions": {
         "entitlements": [],
