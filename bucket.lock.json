@@ -3,20 +3,20 @@
   "apps": {
     "haka-comic": {
       "repo": "raoxwup/haka_comic",
-      "tag": "1.2.8",
-      "releaseID": 467534786,
-      "assetID": 826557780,
-      "assetUpdatedAt": "2026-12-03T09:51:44Z",
+      "tag": "1.2.9",
+      "releaseID": 471975286,
+      "assetID": 844529711,
+      "assetUpdatedAt": "2026-12-07T08:07:18Z",
       "bundleIdentifier": "com.github.raoxwup.hakacomic",
       "version": {
-        "version": "1.2.8",
-        "buildVersion": "1.2.8",
-        "date": "2026-12-03T09:55:01Z",
-        "localizedDescription": "Updates HaKa Comic to version 1.2.8.",
-        "downloadURL": "https://github.com/raoxwup/haka_comic/releases/download/1.2.8/no-codesign-ios-v1.2.8.ipa",
-        "size": 12847818,
+        "version": "1.2.9",
+        "buildVersion": "1",
+        "date": "2026-12-07T08:11:32Z",
+        "localizedDescription": "Updates HaKa Comic to version 1.2.9.",
+        "downloadURL": "https://github.com/raoxwup/haka_comic/releases/download/1.2.9/no-codesign-ios-v1.2.9.ipa",
+        "size": 12838828,
         "minOSVersion": "15.0",
-        "sha256": "eb6ee00f0ca0cc728d18cf13d3deca82cf0037b7e4a025c9caf10a86ace55dfa"
+        "sha256": "08a72187d8012f981909ce2528ca497616499658d8d363c328ed3ad2cbd37982"
       },
       "appPermissions": {
         "entitlements": [],

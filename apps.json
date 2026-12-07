@@ -17,14 +17,14 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.2.8",
-          "buildVersion": "1.2.8",
-          "date": "2026-12-03T09:55:01Z",
-          "localizedDescription": "Updates HaKa Comic to version 1.2.8.",
-          "downloadURL": "https://github.com/raoxwup/haka_comic/releases/download/1.2.8/no-codesign-ios-v1.2.8.ipa",
-          "size": 12847818,
+          "version": "1.2.9",
+          "buildVersion": "1",
+          "date": "2026-12-07T08:11:32Z",
+          "localizedDescription": "Updates HaKa Comic to version 1.2.9.",
+          "downloadURL": "https://github.com/raoxwup/haka_comic/releases/download/1.2.9/no-codesign-ios-v1.2.9.ipa",
+          "size": 12838828,
           "minOSVersion": "15.0",
-          "sha256": "eb6ee00f0ca0cc728d18cf13d3deca82cf0037b7e4a025c9caf10a86ace55dfa"
+          "sha256": "08a72187d8012f981909ce2528ca497616499658d8d363c328ed3ad2cbd37982"
         }
       ],
       "appPermissions": {
@@ -35,11 +35,11 @@
           "NSPhotoLibraryUsageDescription": "Allow Runner to access your photos."
         }
       },
-      "version": "1.2.8",
-      "versionDate": "2026-12-03T09:55:01Z",
-      "versionDescription": "Updates HaKa Comic to version 1.2.8.",
-      "downloadURL": "https://github.com/raoxwup/haka_comic/releases/download/1.2.8/no-codesign-ios-v1.2.8.ipa",
-      "size": 12847818
+      "version": "1.2.9",
+      "versionDate": "2026-12-07T08:11:32Z",
+      "versionDescription": "Updates HaKa Comic to version 1.2.9.",
+      "downloadURL": "https://github.com/raoxwup/haka_comic/releases/download/1.2.9/no-codesign-ios-v1.2.9.ipa",
+      "size": 12838828
     },
     {
       "name": "JHenTai",
