@@ -10,6 +10,6 @@
 | --- | --- | --- | --- | --- |
 | [HaKa Comic](https://github.com/raoxwup/haka_comic) | 1.2.9 (1) | 15.0 | 12.2 MiB | [IPA](https://github.com/raoxwup/haka_comic/releases/download/1.2.9/no-codesign-ios-v1.2.9.ipa) |
 | [JHenTai](https://github.com/jiangtian616/JHenTai) | 8.0.18 (344) | 13.0 | 12.4 MiB | [IPA](https://github.com/jiangtian616/JHenTai/releases/download/v8.0.18/JHenTai_8.0.18%2B344.ipa) |
-| [Tsumiru](https://github.com/Suwayomi/Suwayomi-Tsumiru) | 1.6.6 (5007) | 15.0 | 16.8 MiB | [IPA](https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.6/tsumiru-v1.6.6-ios.ipa) |
+| [Tsumiru](https://github.com/Suwayomi/Suwayomi-Tsumiru) | 1.7.0 (5008) | 15.0 | 16.7 MiB | [IPA](https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.7.0/tsumiru-v1.7.0-ios.ipa) |
 
 本软件源直接链接到上游发布文件，不会重新托管或签名 IPA。
