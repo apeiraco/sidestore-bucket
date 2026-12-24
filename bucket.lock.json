@@ -55,20 +55,20 @@
     },
     "tsumiru": {
       "repo": "Suwayomi/Suwayomi-Tsumiru",
-      "tag": "v1.7.0",
-      "releaseID": 474699853,
-      "assetID": 853809404,
-      "assetUpdatedAt": "2026-12-09T05:04:00Z",
+      "tag": "v1.8.0",
+      "releaseID": 495633431,
+      "assetID": 932452721,
+      "assetUpdatedAt": "2026-12-24T05:03:11Z",
       "bundleIdentifier": "com.suwayomi.tachideskSorayomi",
       "version": {
-        "version": "1.7.0",
-        "buildVersion": "5008",
-        "date": "2026-12-09T05:08:14Z",
-        "localizedDescription": "Updates Tsumiru to version 1.7.0.",
-        "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.7.0/tsumiru-v1.7.0-ios.ipa",
-        "size": 17464944,
+        "version": "1.8.0",
+        "buildVersion": "5009",
+        "date": "2026-12-24T05:16:28Z",
+        "localizedDescription": "Updates Tsumiru to version 1.8.0.",
+        "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.0/tsumiru-v1.8.0-ios.ipa",
+        "size": 17609340,
         "minOSVersion": "15.0",
-        "sha256": "ecdb1c5a4309b97d73e4d2f9888f8f6fb186153ca913162ec2efbad00fd4e139"
+        "sha256": "c22eb7bc005a29c4af9676a728743ebea623d4d61b79c31b0e70f9d3aac4a2cb"
       },
       "appPermissions": {
         "entitlements": [],
