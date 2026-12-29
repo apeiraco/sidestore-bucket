@@ -10,6 +10,6 @@ Only the latest stable version of each app is published.
 | --- | --- | --- | --- | --- |
 | [HaKa Comic](https://github.com/raoxwup/haka_comic) | 1.2.10 (2) | 15.0 | 12.3 MiB | [IPA](https://github.com/raoxwup/haka_comic/releases/download/1.2.10/no-codesign-ios-v1.2.10.ipa) |
 | [JHenTai](https://github.com/jiangtian616/JHenTai) | 8.0.18 (348) | 15.0 | 12.3 MiB | [IPA](https://github.com/jiangtian616/JHenTai/releases/download/v8.0.18%2B348/JHenTai_8.0.18%2B348.ipa) |
-| [Tsumiru](https://github.com/Suwayomi/Suwayomi-Tsumiru) | 1.8.0 (5009) | 15.0 | 16.8 MiB | [IPA](https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.0/tsumiru-v1.8.0-ios.ipa) |
+| [Tsumiru](https://github.com/Suwayomi/Suwayomi-Tsumiru) | 1.8.1 (5010) | 15.0 | 16.8 MiB | [IPA](https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.1/tsumiru-v1.8.1-ios.ipa) |
 
 The source links directly to upstream releases. IPA files are not rehosted or re-signed.
